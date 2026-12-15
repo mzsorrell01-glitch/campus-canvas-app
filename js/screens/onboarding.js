@@ -5,8 +5,7 @@ import { termsHTML, TERMS_LAST_UPDATED } from '../terms-content.js';
 
 let intent = 'submit'; // 'submit' | 'vote'
 
-HERO_PHOTO = 'assets/DSC04037.jpg';
-
+const HERO_PHOTO = 'assets/DSC04037.jpg';
 // What students can do, shown under the landing intro.
 const FEATURES = [
   [`<svg viewBox="0 0 24 24" fill="none" width="20" height="20"><rect x="3.5" y="5.5" width="14" height="13" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M6.5 8.5V4.5a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v11a1 1 0 0 1-1 1h-2" stroke="currentColor" stroke-width="1.5"/><path d="M5 16l3.5-3.5 2.5 2.5 2-2 3 3" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>`,
