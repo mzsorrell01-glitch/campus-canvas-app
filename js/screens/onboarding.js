@@ -5,7 +5,7 @@ import { termsHTML, TERMS_LAST_UPDATED } from '../terms-content.js';
 
 let intent = 'submit'; // 'submit' | 'vote'
 
-const HERO_PHOTO = 'assets/hero-frosh.webp';
+HERO_PHOTO = 'assets/DSC04037.jpg';
 
 // What students can do, shown under the landing intro.
 const FEATURES = [
