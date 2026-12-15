@@ -18,65 +18,114 @@ const FEATURES = [
 ];
 
 export function landing(root) {
-  // Black, white and gold side by side: the message sits on ivory and the
-  // buttons on a black band. The photo grows on taller phones to fill the
-  // screen above them; its only shading is at the top, behind the logo. On
-  // laptops the band spans the whole right-hand column (the <style> below
-  // widens the laptop layout's centred column for it).
   root.innerHTML = `
     <div class="screen landing" style="background:#FBF8F2;">
       <style>
-        .landing-features { display:grid; grid-template-columns:repeat(3, 1fr); margin-top:24px; border-top:1px solid rgba(27,25,22,.12); }
-        .landing-features > div { padding:16px 10px 2px; }
-        .landing-features > div:first-child { padding-left:0; }
-        .landing-features > div + div { border-left:1px solid rgba(27,25,22,.12); }
         @media (min-width: 900px) {
-          .landing > .landing-scroll { background: #FBF8F2 !important; }
-          .landing-copy { padding: 0 48px 44px !important; }
-          .landing-actions { max-width: none !important; justify-self: stretch !important; padding: 40px 48px 56px !important; }
-          .landing-actions > .btn { max-width: 420px; margin-left: auto; margin-right: auto; }
+          .landing > .landing-scroll { background:#FBF8F2 !important; }
+          .landing-copy { padding:28px 48px 44px !important; }
+          .landing-actions { max-width:none !important; justify-self:stretch !important; padding:40px 48px 56px !important; }
+          .landing-actions > .btn { max-width:420px; margin-left:auto; margin-right:auto; }
         }
       </style>
+
       <div class="scroll landing-scroll" style="display:flex; flex-direction:column;">
+
         <div class="landing-hero" style="position:relative; height:240px; height:max(240px, calc(100svh - 640px)); overflow:hidden; flex:none;">
           <div style="position:absolute; inset:0; ${photoStyle(HERO_PHOTO)}"></div>
           <div style="position:absolute; inset:0; background:linear-gradient(180deg, rgba(21,19,15,.45) 0%, rgba(21,19,15,0) 22%);"></div>
           <img src="assets/monogram-transparent.png" alt="ArtUP" style="position:absolute; left:26px; top:24px; height:32px; width:auto; display:block; filter:drop-shadow(0 1px 6px rgba(21,19,15,.45));" />
         </div>
+
         <div class="landing-copy" style="padding:28px 26px 30px; background:#FBF8F2; flex:1;">
-          <p style="margin:0 0 14px; font-size:12px; letter-spacing:.26em; text-transform:uppercase; color:#A6842C;">Queen's University · Class of 2027</p>
-          <h1 class="h-serif" style="font-size:40px; line-height:1.02; margin-bottom:16px; color:#15130F;">Campus Canvas</h1>
-          <p style="margin:0; font-size:16.5px; font-weight:300; line-height:1.7; color:#4A443A;">Three photographs of the places that defined your years here. Kingston artists turn the most-loved images into original works.</p>
-          <div class="landing-features">
-            ${FEATURES.map(([icon, title, body]) => `
-              <div>
-                <span style="display:block; width:20px; height:20px; color:#A6842C; margin-bottom:10px;">${icon}</span>
-                <p class="h-serif" style="font-size:17.5px; line-height:1.2; color:#15130F; margin-bottom:6px;">${title}</p>
-                <p style="margin:0; font-size:13.5px; font-weight:300; line-height:1.45; color:#5B5449;">${body}</p>
-              </div>`).join('')}
+
+          <p style="margin:0 0 14px; font-size:12px; letter-spacing:.26em; text-transform:uppercase; color:#A6842C;">
+            Queen's University · Class of 2027
+          </p>
+
+          <h1 class="h-serif" style="font-size:40px; line-height:1.02; margin-bottom:16px; color:#15130F;">
+            Campus Canvas
+          </h1>
+
+          <p style="margin:0 0 22px; font-size:12px; letter-spacing:.18em; text-transform:uppercase; color:#A6842C;">
+            The photo contest has concluded
+          </p>
+
+          <h2 class="h-serif" style="font-size:27px; line-height:1.2; margin-bottom:14px; color:#15130F;">
+            Thank you to our participants!
+          </h2>
+
+          <p style="font-size:16.5px; font-weight:300; line-height:1.7; color:#4A443A;">
+            ArtUP Life would like to extend a sincere thank you to everyone who participated in our inaugural Campus Canvas Photo Contest at Queen's University.
+          </p>
+
+          <p style="font-size:16.5px; font-weight:300; line-height:1.7; color:#4A443A;">
+            We are grateful for the creativity, enthusiasm and personal memories shared through your photographs.
+          </p>
+
+          <div style="margin-top:26px; padding-top:24px; border-top:1px solid rgba(27,25,22,.12);">
+
+            <h2 class="h-serif" style="font-size:25px; margin-bottom:12px; color:#15130F;">
+              Contest Update
+            </h2>
+
+            <p style="font-size:15px; font-weight:300; line-height:1.7; color:#4A443A;">
+              The contest received 18 qualifying submissions, below the minimum requirement of 30 established in the official contest terms and conditions. Accordingly, ArtUP has formally cancelled the original contest and its associated prize arrangement.
+            </p>
+
+            <h2 class="h-serif" style="font-size:25px; margin:24px 0 12px; color:#15130F;">
+              Recognition Awards
+            </h2>
+
+            <p style="font-size:15px; font-weight:300; line-height:1.7; color:#4A443A;">
+              As a separate initiative, ArtUP has introduced special financial Recognition Awards to acknowledge outstanding submissions based on the final voting results.
+            </p>
+
+            <p style="font-size:15px; font-weight:300; line-height:1.7; color:#4A443A;">
+              Eligible award recipients will receive individual notifications from the ArtUP team.
+            </p>
+
+            <h2 class="h-serif" style="font-size:25px; margin:24px 0 12px; color:#15130F;">
+              Looking Ahead
+            </h2>
+
+            <p style="font-size:15px; font-weight:300; line-height:1.7; color:#4A443A;">
+              Campus Canvas marks an important first step in ArtUP's journey to connect art, creativity and the Queen's University community.
+            </p>
+
+            <p style="font-size:15px; font-weight:300; line-height:1.7; color:#4A443A;">
+              Thank you again for being part of our first Campus Canvas experience. Stay tuned for more ArtUP activities in 2027.
+            </p>
+
+            <p style="margin-top:24px; font-weight:500; color:#15130F;">
+              The ArtUP Team
+            </p>
+
           </div>
         </div>
+
         <div class="landing-actions" style="padding:28px 26px 34px; background:#15130F;">
-          <button class="btn btn-gold-dark" id="enter-btn">Submit Your 3 Photos</button>
-          <button class="btn btn-outline-light" id="vote-only-btn" style="margin-top:12px;">Just here to vote</button>
-          ${Store.currentParticipant() ? '' : `<p style="margin:18px 0 0; text-align:center; font-size:14.5px; font-weight:300; color:#CFC7B6;">Already signed up? <a href="#/login" style="color:#D9B85C; text-decoration:underline; text-underline-offset:3px;">Log in</a></p>`}
+
+          <button class="btn btn-gold-dark" id="visit-artup">
+            Visit ArtUP.life
+          </button>
+
+          <button class="btn btn-outline-light" id="contact-artup" style="margin-top:12px;">
+            Contact ArtUP
+          </button>
+
         </div>
       </div>
     </div>`;
 
-  root.querySelector('#enter-btn').addEventListener('click', () => {
-    intent = 'submit';
-    if (Store.currentParticipant() && !Store.isApproved()) { Router.go('#/pending'); return; }
-    Router.go(Store.currentParticipant() ? (Store.hasAcceptedCurrentTerms() ? '#/submit' : '#/terms-gate') : '#/register');
+  root.querySelector('#visit-artup').addEventListener('click', () => {
+    window.location.href = 'https://www.artup.life';
   });
-  root.querySelector('#vote-only-btn').addEventListener('click', () => {
-    intent = 'vote';
-    // The first cards download while they fill in their name and email.
-    preloadPhotos(Store.votingQueue().slice(0, 2));
-    Router.go(Store.currentParticipant() ? '#/vote' : '#/register');
+
+  root.querySelector('#contact-artup').addEventListener('click', () => {
+    window.location.href = 'https://www.artup.life/contact/';
   });
 }
-
 export function register(root) {
   root.innerHTML = `
     <div class="screen">
